@@ -13,8 +13,8 @@ UAP PM Final Exam submission for the **Informatics Laboratory, University of Muh
 
 1. Clone the repository and enter the project directory:
    ```cmd
-   git clone <YOUR_GITHUB_REPO_URL>
-   cd <YOUR_REPO_FOLDER>
+   git clone https://github.com/scratchx3/SMS-Spam-Detection-Using-TF-IDF-and-Classification-Models.git
+   cd SMS-Spam-Detection-Using-TF-IDF-and-Classification-Models
    ```
 2. Install dependencies (Python 3.10+ recommended):
    ```cmd
@@ -52,5 +52,5 @@ Evaluated on the held-out test split at classification threshold `0.50`:
 
 ## Live Demo Link
 
-- **Streamlit Community Cloud:** `<ADD_YOUR_DEPLOYED_STREAMLIT_URL>` (e.g., `https://<app-name>.streamlit.app`)
+- **Streamlit Demo:** `https://sms-spam-detection-using-tf-idf-and-classification-models-mypj.streamlit.app/` 
 - **Local Demo:** `http://localhost:8501` via `streamlit run app_dl.py`
